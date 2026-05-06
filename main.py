@@ -7,6 +7,7 @@ from routers.reports import router as reports_router
 
 app = FastAPI(title="Aviyana AI Workflow")
 
+
 Base.metadata.create_all(bind=engine)
 
 app.include_router(user_router)

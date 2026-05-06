@@ -4,6 +4,7 @@ from config import Config
 
 client = anthropic.Anthropic(api_key=Config.CLAUDE_API_KEY)
 
+
 def analyze_request(customer, request_type, message):
 
     prompt = f"""

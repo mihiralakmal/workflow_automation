@@ -23,6 +23,7 @@ def get_db():
         db.close()
 
 
+
 # ------------------------------------------
 # Register User
 # ------------------------------------------
@@ -46,6 +47,7 @@ def register(data: RegisterSchema, db: Session = Depends(get_db)):
     db.commit()
 
     return {"message": "User created successfully"}
+
 
 
 # ------------------------------------------

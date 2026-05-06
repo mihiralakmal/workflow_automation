@@ -45,6 +45,7 @@ def summary(db: Session = Depends(get_db)):
     }
 
 
+
 # ------------------------------------------
 # Request Type Analytics
 # ------------------------------------------
@@ -59,6 +60,7 @@ def request_types(db: Session = Depends(get_db)):
     ).all()
 
     return data
+
 
 
 # ------------------------------------------
